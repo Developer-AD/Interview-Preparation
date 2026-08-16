@@ -1,0 +1,71 @@
+1. Retrieve the details of products whose name contains the word 'Phone'.
+ 
+ 
+	product_id | product_name
+	-------------------------
+	1          | Smartphone
+	2          | Laptop
+	3          | Phone Case
+
+ SELECT product_name FROM table WHERE product_name like '%Phone%';
+
+
+2. You have two tables: employees and departments. Retrieve the details of all employees along with their department names.
+
+
+	employee_id | employee_name | department_id
+	------------------------------------------
+	1           | John          | 101
+	2           | Alice         | 102
+	3           | Bob           | 101
+
+
+	department_id | department_name
+	-------------------------------
+	101           | HR
+	102           | IT
+
+
+SELECT emp.employee_id, employee_name, emp.department_id, department_name FROM employee emp LEFT JOIN department dept ON emp.department_id=dept.department_id;
+
+
+3. How to  retrieve all orders with a total amount greater than the average total amount of orders.
+               
+   order_id | total_amount
+	-----------------------
+	1        | 100
+	2        | 200
+	3        | 150
+	4        | 300
+ 
+SELECT * FROM order where total_amount>(SELECT AVG(total_amount) FROM order);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
